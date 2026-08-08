@@ -7,6 +7,8 @@ The controller protects itself in three layers so it never exceeds the **5 A (5,
 
 ## 한국어
 
+![배선 개념도](img/wiring.svg)
+
 ### 3단 보호 사다리
 
 LED가 많이 켜질수록 전류가 늘어납니다. 컨트롤러는 다음 순서로 대응합니다.

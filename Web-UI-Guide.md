@@ -32,6 +32,10 @@ A guide to the product screen you get by connecting to the device (e.g. `http://
 - **그룹 이름 변경**, **연결 모드**(하나로 잇기 / 함께 재생), **구성 목록**(순서·방향·혼자·제거)을 관리합니다.
 - 자세한 등록 절차는 [[그룹과 기기 등록|Groups-and-Registration]] 참고.
 
+**연결 모드 / Connection mode:**
+
+![연결 모드](img/connection-mode.svg)
+
 ![구성 행 해부 + 슬레이브 화면 경고](img/ui-group.svg)
 
 > ⚠️ **슬레이브 기기 화면에서는 조명(라이트 탭)만 사용하세요.** 그룹·시퀀스·설정 조작은 눌려도 저장되지 않고(성공 메시지가 떠도 5초 뒤 원복), 특히 **그룹 이름 변경은 그 기기를 그룹에서 이탈시킵니다.** 이런 조작은 반드시 **마스터 화면**에서 하세요.
