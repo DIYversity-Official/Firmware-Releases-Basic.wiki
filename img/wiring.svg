@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 440" font-family="'Segoe UI',system-ui,sans-serif" width="100%">
+  <rect x="0" y="0" width="860" height="440" rx="14" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+  <text x="430" y="34" text-anchor="middle" font-size="19" font-weight="700" fill="#1f2328">배선 개념도 / Wiring concept</text>
+
+  <!-- Power in -->
+  <rect x="32" y="120" width="96" height="56" rx="8" fill="#e5e7eb" stroke="#9ca3af"/>
+  <text x="80" y="144" text-anchor="middle" font-size="12" font-weight="700" fill="#374151">DC 입력</text>
+  <text x="80" y="162" text-anchor="middle" font-size="10" fill="#57606a">5V 전원</text>
+
+  <!-- Controller box -->
+  <rect x="200" y="72" width="300" height="230" rx="12" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="350" y="98" text-anchor="middle" font-size="14" font-weight="700" fill="#1e3a8a">DIYversity 컨트롤러 (ESP32-C3)</text>
+
+  <!-- INA current sensor -->
+  <rect x="222" y="116" width="120" height="42" rx="7" fill="#dbeafe" stroke="#3b82f6"/>
+  <text x="282" y="134" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1e3a8a">전류계 INA226</text>
+  <text x="282" y="149" text-anchor="middle" font-size="9" fill="#1e3a8a">5mΩ 션트</text>
+
+  <!-- DCDC -->
+  <rect x="358" y="116" width="120" height="42" rx="7" fill="#dbeafe" stroke="#3b82f6"/>
+  <text x="418" y="134" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1e3a8a">DCDC 레일</text>
+  <text x="418" y="149" text-anchor="middle" font-size="9" fill="#1e3a8a">EN=GPIO7</text>
+
+  <!-- MCU pins -->
+  <rect x="222" y="176" width="256" height="46" rx="7" fill="#ffffff" stroke="#93c5fd"/>
+  <text x="350" y="195" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1e3a8a">GPIO 핀</text>
+  <text x="234" y="214" font-size="9.5" fill="#374151">LED 데이터=GPIO4 · 트리거 입력=GPIO21 · 초기화 버튼=GPIO9</text>
+
+  <!-- overcurrent note -->
+  <rect x="222" y="238" width="256" height="48" rx="7" fill="#fef2f2" stroke="#ef4444"/>
+  <text x="350" y="257" text-anchor="middle" font-size="10.5" font-weight="700" fill="#b91c1c">과전류 하드컷 5,000 mA</text>
+  <text x="350" y="273" text-anchor="middle" font-size="9" fill="#b91c1c">커넥터 정격 초과 시 레일 차단</text>
+
+  <!-- LED strip out -->
+  <rect x="560" y="112" width="272" height="56" rx="8" fill="#111827"/>
+  <circle cx="588" cy="140" r="7" fill="#fbbf24"/><circle cx="620" cy="140" r="7" fill="#fbbf24"/>
+  <circle cx="652" cy="140" r="7" fill="#fbbf24"/><circle cx="684" cy="140" r="7" fill="#fbbf24"/>
+  <circle cx="716" cy="140" r="7" fill="#fbbf24"/><circle cx="748" cy="140" r="7" fill="#fbbf24"/>
+  <circle cx="780" cy="140" r="7" fill="#fbbf24"/><circle cx="812" cy="140" r="7" fill="#fbbf24"/>
+  <text x="696" y="190" text-anchor="middle" font-size="11" font-weight="700" fill="#57606a">LED 스트립 (라인)</text>
+
+  <!-- trigger input -->
+  <rect x="560" y="222" width="130" height="52" rx="8" fill="#f0fdf4" stroke="#22c55e"/>
+  <text x="625" y="243" text-anchor="middle" font-size="10.5" font-weight="700" fill="#166534">외부 트리거</text>
+  <text x="625" y="259" text-anchor="middle" font-size="9" fill="#166534">스위치/센서 → GPIO21</text>
+
+  <!-- arrows -->
+  <defs><marker id="ah" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#6b7280"/></marker></defs>
+  <line x1="128" y1="148" x2="200" y2="148" stroke="#6b7280" stroke-width="2" marker-end="url(#ah)"/>
+  <line x1="500" y1="140" x2="560" y2="140" stroke="#6b7280" stroke-width="2" marker-end="url(#ah)"/>
+  <line x1="560" y1="248" x2="500" y2="248" stroke="#22c55e" stroke-width="2" marker-end="url(#ah)"/>
+  <line x1="500" y1="248" x2="480" y2="230" stroke="#22c55e" stroke-width="2"/>
+
+  <!-- notes -->
+  <g>
+    <rect x="32" y="322" width="800" height="98" rx="10" fill="#fffbeb" stroke="#f59e0b" stroke-width="1"/>
+    <text x="52" y="348" font-size="12.5" fill="#1f2328">• 전류계(INA226)가 DCDC 출력 전류를 실시간 측정 → <tspan font-weight="700">자동 밝기 제한(ABL)</tspan>과 <tspan font-weight="700">과전류 보호</tspan>의 근거.</text>
+    <text x="52" y="372" font-size="12.5" fill="#1f2328">• 트리거 입력(GPIO21)은 <tspan font-weight="700">그룹 안 어느 기기에 배선해도</tspan> 그룹 전체를 움직입니다(슬레이브가 마스터에 전달).</text>
+    <text x="52" y="396" font-size="11.5" fill="#57606a">• EN: The INA226 current sensor drives both ABL and overcurrent cutoff. A trigger wired to ANY device fires the whole group.</text>
+    <text x="52" y="414" font-size="11" fill="#b45309">⚠ 초기화 버튼(GPIO9)은 전원 인가 시 누르고 있으면 안 됩니다 — 부팅되지 않습니다.</text>
+  </g>
+</svg>
