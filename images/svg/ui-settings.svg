@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 470" font-family="'Segoe UI',system-ui,sans-serif" width="100%">
+  <rect x="0" y="0" width="760" height="470" rx="14" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+  <text x="380" y="32" text-anchor="middle" font-size="18" font-weight="700" fill="#1f2328">⚙️ 설정 탭 / Settings tab</text>
+
+  <!-- phone frame -->
+  <rect x="40" y="56" width="300" height="392" rx="20" fill="#0f172a"/>
+  <rect x="52" y="76" width="276" height="356" rx="8" fill="#f8fafc"/>
+
+  <!-- device target chips -->
+  <text x="66" y="98" font-size="9" font-weight="700" fill="#64748b">설정 대상</text>
+  <rect x="66" y="104" width="60" height="20" rx="10" fill="#3b82f6"/><text x="96" y="118" text-anchor="middle" font-size="9" fill="#fff">마스터</text>
+  <rect x="132" y="104" width="66" height="20" rx="10" fill="#e2e8f0"/><text x="165" y="118" text-anchor="middle" font-size="9" fill="#475569">슬레이브1</text>
+  <rect x="204" y="104" width="66" height="20" rx="10" fill="#e2e8f0"/><text x="237" y="118" text-anchor="middle" font-size="9" fill="#475569">슬레이브2</text>
+
+  <!-- this controller card -->
+  <rect x="66" y="134" width="248" height="86" rx="7" fill="#fff" stroke="#e2e8f0"/>
+  <text x="78" y="152" font-size="9.5" font-weight="700" fill="#1f2328">이 제어기</text>
+  <text x="78" y="172" font-size="9" fill="#475569">장비</text><rect x="180" y="162" width="126" height="15" rx="4" fill="#dcfce7"/><text x="243" y="173" text-anchor="middle" font-size="8" fill="#166534">LINE 5V · 자동 인식</text>
+  <text x="78" y="192" font-size="9" fill="#475569">LED 개수</text><text x="150" y="192" font-size="9" fill="#1f2328">52 px</text>
+  <text x="210" y="192" font-size="8.5" fill="#2563eb">자동 감지</text><text x="270" y="192" font-size="8.5" fill="#2563eb">직접 입력</text>
+  <text x="78" y="210" font-size="9" fill="#475569">역할</text><text x="150" y="210" font-size="9" fill="#1f2328">마스터 (자동)</text>
+
+  <!-- power card -->
+  <rect x="66" y="228" width="248" height="70" rx="7" fill="#fff" stroke="#e2e8f0"/>
+  <text x="78" y="246" font-size="9.5" font-weight="700" fill="#1f2328">전력</text>
+  <text x="78" y="264" font-size="9" fill="#475569">실시간 전류</text><text x="270" y="264" text-anchor="end" font-size="9" fill="#1f2328">1,234 mA</text>
+  <rect x="78" y="272" width="228" height="8" rx="4" fill="#e2e8f0"/><rect x="78" y="272" width="56" height="8" rx="4" fill="#22c55e"/>
+  <line x1="272" y1="270" x2="272" y2="282" stroke="#ef4444" stroke-width="1.5"/>
+  <text x="78" y="292" font-size="8" fill="#94a3b8">0</text><text x="306" y="292" text-anchor="end" font-size="8" fill="#94a3b8">한계 5,000 mA</text>
+
+  <!-- system card -->
+  <rect x="66" y="306" width="248" height="74" rx="7" fill="#fff" stroke="#e2e8f0"/>
+  <text x="78" y="324" font-size="9.5" font-weight="700" fill="#1f2328">시스템</text>
+  <text x="78" y="343" font-size="9" fill="#475569">펌웨어</text><text x="200" y="343" font-size="9" fill="#1f2328">v1.0.4</text><text x="270" y="343" font-size="8.5" fill="#2563eb">업데이트</text>
+  <text x="78" y="362" font-size="9" fill="#475569">네트워크</text><text x="180" y="362" font-size="9" fill="#1f2328">우리집WiFi</text><text x="278" y="362" font-size="8.5" fill="#2563eb">변경 ›</text>
+
+  <!-- bottom tabs -->
+  <rect x="52" y="406" width="276" height="22" rx="6" fill="#eef2f6"/>
+  <text x="290" y="421" text-anchor="middle" font-size="9" font-weight="700" fill="#3b82f6">⚙️설정</text>
+  <text x="90" y="421" text-anchor="middle" font-size="9" fill="#64748b">💡라이트</text>
+  <text x="160" y="421" text-anchor="middle" font-size="9" fill="#64748b">🔗그룹</text>
+  <text x="222" y="421" text-anchor="middle" font-size="9" fill="#64748b">🎬시퀀스</text>
+
+  <!-- callouts -->
+  <g>
+    <line x1="340" y1="114" x2="392" y2="114" stroke="#94a3b8"/><text x="400" y="110" font-size="12" font-weight="700" fill="#1f2328">설정 대상</text><text x="400" y="127" font-size="10.5" fill="#57606a">칩으로 기기 선택 → 아래 값이 그 기기 것</text>
+    <line x1="340" y1="192" x2="392" y2="192" stroke="#94a3b8"/><text x="400" y="185" font-size="12" font-weight="700" fill="#1f2328">LED 개수</text><text x="400" y="202" font-size="10.5" fill="#57606a">자동 감지 / 직접 입력 (총개수·시작점·실동작)</text>
+    <line x1="340" y1="276" x2="392" y2="276" stroke="#94a3b8"/><text x="400" y="269" font-size="12" font-weight="700" fill="#1f2328">전력 게이지</text><text x="400" y="286" font-size="10.5" fill="#57606a">빨간선=85% · 한계 5,000 mA (읽기 전용)</text>
+    <line x1="340" y1="343" x2="392" y2="343" stroke="#94a3b8"/><text x="400" y="336" font-size="12" font-weight="700" fill="#1f2328">펌웨어 업데이트</text><text x="400" y="353" font-size="10.5" fill="#57606a">반드시 마스터 화면에서 실행</text>
+    <line x1="340" y1="362" x2="392" y2="362" stroke="#94a3b8"/><text x="400" y="378" font-size="12" font-weight="700" fill="#1f2328">네트워크</text><text x="400" y="395" font-size="10.5" fill="#57606a">WiFi 검색·비밀번호 입력·변경</text>
+  </g>
+</svg>
